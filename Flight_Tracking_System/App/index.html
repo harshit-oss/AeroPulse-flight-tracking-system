@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flight Tracking System</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="container">
+        <div class="logo-title">
+        <h1>AeroPulse</h1>
+        <div class="logo-img">
+            <!--logo here-->
+        </div>
+        </div>
+        <br/>
+        <section id="search-section">
+            <h2>Search Flight<i class="fa-solid fa-magnifying-glass-location"></i></h2>
+            <form id="SearchForm">
+                <h3>Flight Number<i class="fa-solid fa-hashtag"></i>:</h3>
+                <input type="text" id="flightNumber" placeholder="e.g., AI101">
+                <button type="submit" id="search-btn">Search</button>
+            </form>
+            <!--result section-->
+    <section id="result-section">
+        <h3>Flight details<i class="fa-solid fa-circle-info"></i>:</h3>
+        <div id="flightResult">
+            <!--flight info-->
+            </div>
+    </section>
+        </section>
+    </div>
+    <div class="background-img">
+        <!--background-image-->
+        <div class="nav-links">
+        <a href="about.html">About Us</a>
+        <a href="guide.html">Guide</a>
+        <a href="contact.html">Contact Us</a> 
+    </div>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
